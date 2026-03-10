@@ -41,5 +41,4 @@ This will download the dataset and regenerate `model.pkl` and `vectorizer.pkl`.
 ## 📜 Dataset
 The model is trained on the [UCI SMS Spam Collection Dataset](https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset).
 
----
-Developed by Antigravity
+

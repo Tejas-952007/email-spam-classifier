@@ -126,4 +126,4 @@ st.sidebar.info(
     "It processes text by lowercasing, tokenizing, removing stopwords/punctuation, and stemming."
 )
 st.sidebar.markdown("---")
-st.sidebar.write("Developed with ❤️ by Antigravity")
+
