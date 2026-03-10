@@ -1,5 +1,7 @@
 # 📧 Email/SMS Spam Classifier
 
+### 🌐 Live Website: [smart-spam-detector.streamlit.app](https://smart-spam-detector.streamlit.app/)
+
 A machine learning-powered web application that classifies messages as **Spam** or **Ham** (Not Spam). This project uses a **Multinomial Naive Bayes** model with TF-IDF vectorization.
 
 ## 🚀 Features
