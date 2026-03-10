@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+# Models can be large, but for this project we might want to include them for easy deployment
+# vectorizer.pkl
+# model.pkl
